@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101522"><title>ReplayForge — Free Fire Replay Converter</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header><div class="logo">RF</div><div><h1>ReplayForge</h1><p class="muted">Free Fire replay → MP4</p></div><span class="pill">CLOUD BETA</span></header>
+  <section class="hero"><p class="eyebrow">REPLAY STUDIO</p><h2>Turn your match replay<br>into a video.</h2><p class="muted">Upload your replay and choose your export settings.</p></section>
+  <section class="panel">
+    <form id="uploadForm">
+      <label class="upload" for="replay"><span class="uploadIcon">↑</span><strong>Choose replay file</strong><small>.MReplay or .bin · Max 100 MB</small><input id="replay" name="replay" type="file" accept=".mreplay,.bin" required></label>
+      <div class="grid">
+        <label>Free Fire version<select name="game_version" id="version"><option>1.132.1</option><option>1.132.5</option><option>Other / test build</option></select></label>
+        <label>Video quality<select name="quality"><option value="4k">4K (requested)</option><option value="1440p">1440p</option><option value="1080p">1080p</option></select></label>
+        <label>Frame rate<select name="fps"><option value="60">60 FPS</option><option value="30">30 FPS</option></select></label>
+      </div>
+      <button id="submit" type="submit">Upload replay</button>
+      <p id="message" class="message" role="status">Actual game playback worker is not connected yet.</p>
+    </form>
+  </section>
+  <section class="panel statusPanel"><div class="row"><h3>Conversion status</h3><span class="pill mutedPill">BETA</span></div><p id="jobStatus" class="muted">No replay uploaded yet.</p><a id="download" class="download hidden" href="#">Download MP4</a></section>
+  <section class="panel"><div class="row"><h3>Credit wallet</h3><span class="credit">◇ <b id="balance">0</b> credits</span></div><p class="muted">Ad rewards are not enabled in this starter. Credits shown here are demo-only.</p></section>
+  <footer>ReplayForge · Starter build · No real MP4 rendering yet</footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
